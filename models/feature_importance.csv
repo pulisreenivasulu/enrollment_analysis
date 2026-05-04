@@ -1,0 +1,73 @@
+Feature,Importance,Model
+Enrolment_Roll2,0.9662024239440966,Random Forest
+Child_Labour_Rate,0.014097913070107947,Random Forest
+Enrolment_Lag1,0.0036927419519272656,Random Forest
+Unemployment_Rate,0.0022237079965046706,Random Forest
+PTR_Primary,0.0017490966531499422,Random Forest
+Unemp_Lag1,0.0016099073135674542,Random Forest
+GSDP_Growth,0.0012253613599083179,Random Forest
+Schools_Growth,0.0011185564967779416,Random Forest
+Population_Lakhs,0.0010990147550583296,Random Forest
+Schools_per_Lakh,0.000835267474042225,Random Forest
+GSDP_Crore,0.0008118669473212078,Random Forest
+Literacy_Rate,0.0008107359006964307,Random Forest
+State_Year_Interaction,0.0008062073482619718,Random Forest
+Rural_Pop_Pct,0.0006481544688620059,Random Forest
+Development_Index,0.0006179047186715728,Random Forest
+Poverty_Literacy_Ratio,0.0005231001368855842,Random Forest
+GSDP_Log,0.0004932302278698159,Random Forest
+Poverty_Rate,0.0003932249667450338,Random Forest
+Years_Squared,0.0002579007770910893,Random Forest
+Years_Since_2006,0.000245531405256052,Random Forest
+Year_Idx,0.000237921523794871,Random Forest
+State_Avg_GSDP,0.00017761509881357123,Random Forest
+State_Avg_Literacy,6.291081654424996e-05,Random Forest
+State_Avg_Poverty,5.9704648045855676e-05,Random Forest
+Enrolment_Roll2,0.9783104022946608,Gradient Boosting
+Enrolment_Lag1,0.008990878472566917,Gradient Boosting
+Unemployment_Rate,0.0025373933548699787,Gradient Boosting
+Schools_Growth,0.0016206968528978613,Gradient Boosting
+PTR_Primary,0.001360318151326602,Gradient Boosting
+Unemp_Lag1,0.0011262057665422556,Gradient Boosting
+Child_Labour_Rate,0.0009547710241333212,Gradient Boosting
+Literacy_Rate,0.0006672908966884655,Gradient Boosting
+GSDP_Growth,0.0005932956700895912,Gradient Boosting
+Population_Lakhs,0.0005883324472830895,Gradient Boosting
+Schools_per_Lakh,0.0005799668913202404,Gradient Boosting
+GSDP_Log,0.0005193983271862039,Gradient Boosting
+GSDP_Crore,0.0004545962807952724,Gradient Boosting
+State_Year_Interaction,0.00039747088150696787,Gradient Boosting
+Rural_Pop_Pct,0.00026009539785571995,Gradient Boosting
+Poverty_Rate,0.0002489476428516183,Gradient Boosting
+Poverty_Literacy_Ratio,0.00016767542237149986,Gradient Boosting
+Years_Since_2006,0.00015659882568473728,Gradient Boosting
+State_Avg_GSDP,0.00015271379576687808,Gradient Boosting
+Year_Idx,0.0001102441976671131,Gradient Boosting
+Years_Squared,0.00010214713061068203,Gradient Boosting
+Development_Index,7.924701823482304e-05,Gradient Boosting
+State_Avg_Literacy,1.8915288367447425e-05,Gradient Boosting
+State_Avg_Poverty,2.3979687218259025e-06,Gradient Boosting
+Enrolment_Roll2,0.743882417678833,XGBoost
+Child_Labour_Rate,0.1061805784702301,XGBoost
+Development_Index,0.025624960660934448,XGBoost
+Unemployment_Rate,0.012287759222090244,XGBoost
+PTR_Primary,0.010869520716369152,XGBoost
+Unemp_Lag1,0.010592562146484852,XGBoost
+Enrolment_Lag1,0.009809616953134537,XGBoost
+State_Avg_GSDP,0.009394774213433266,XGBoost
+GSDP_Growth,0.008263738825917244,XGBoost
+Poverty_Rate,0.008095755241811275,XGBoost
+Poverty_Literacy_Ratio,0.007489761337637901,XGBoost
+Schools_Growth,0.007156330160796642,XGBoost
+Schools_per_Lakh,0.006336740683764219,XGBoost
+Population_Lakhs,0.005904892459511757,XGBoost
+Literacy_Rate,0.005774273071438074,XGBoost
+Rural_Pop_Pct,0.0051686204969882965,XGBoost
+State_Year_Interaction,0.005088210571557283,XGBoost
+Year_Idx,0.004558817483484745,XGBoost
+GSDP_Crore,0.003953309264034033,XGBoost
+State_Avg_Literacy,0.003567422041669488,XGBoost
+GSDP_Log,0.0,XGBoost
+Years_Since_2006,0.0,XGBoost
+Years_Squared,0.0,XGBoost
+State_Avg_Poverty,0.0,XGBoost
